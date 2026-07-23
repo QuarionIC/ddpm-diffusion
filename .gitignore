@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# uv-managed virtual environment
+.venv/
+
+# downloaded MNIST data
+data/
+
+# model checkpoints
+checkpoints/
+
+# jupyter
+.ipynb_checkpoints/
